@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Navbar, Container, Nav } from 'react-bootstrap';
 import { FaUsers, FaSignOutAlt } from 'react-icons/fa';
 import styles from './NavBarra.module.css';
-import logo from "../images/logo-senai.png";
+import logo from "../images/logo-hotel.png";
 
 const NavBarra = () => {
   const navigate = useNavigate();
@@ -56,7 +56,7 @@ const NavBarra = () => {
     <Navbar className={styles.navbar} expand={false}>
       <Container fluid className={styles.container}>
         <div className={styles.logo}>
-          <img src={logo} alt="Logo Senai" className={styles.logo} onClick={handleReturnOnImage} />
+          <img src={logo} alt="Logo Hotel" className={styles.logo} onClick={handleReturnOnImage} />
         </div>
         <div className={styles.searchContainer}>
           <input

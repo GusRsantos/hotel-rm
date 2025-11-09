@@ -1,9 +1,9 @@
-CREATE DATABASE achadosperdidos;
-use achadosperdidos;
+CREATE DATABASE hotelrm;
+use hotelrm ;
 
-drop database achadosperdidos;
+drop database hotelrm;
 drop table usuario;
-drop table objeto;
+drop table quarto;
 
 create table usuario (
 	id_usuario int primary key auto_increment,
@@ -12,17 +12,17 @@ create table usuario (
     senha_usuario varchar(15) not null,
     tipo_usuario enum('administrador', 'funcionario'));
 
-create table objeto (
+create table quarto (
 	id_objeto int primary key auto_increment not null,
-    nome_objeto varchar(30) not null,
+    nome_quarto varchar(30) not null,
     hora_entrada time,
     data_entrada date,
     descricao varchar(100) not null,
     foto varchar(100),
-	status enum('achado', 'perdido') DEFAULT('perdido')
+	status enum('Disponível', 'limpeza') DEFAULT('Limpeza')
 );
 
-INSERT INTO objeto (nome_objeto, hora_entrada, data_entrada, descricao, foto, status)
+INSERT INTO quarto (nome_quarto, hora_entrada, data_entrada, descricao, foto, status)
 VALUES
 ('Garrafa Stanley', '10:00', '2024-11-12', 'Garrafa de metal grande', '1732543160492_garrafa-stanley.jpg', DEFAULT),
 ('Garrafa Farm', '12:30', '2024-11-13', 'Garrafa rosa decorada', 'garrafa-farm.jpg', DEFAULT);

@@ -139,4 +139,3 @@ const CadastrarObjeto = () => {
 };
 
 export default CadastrarObjeto;
-!
